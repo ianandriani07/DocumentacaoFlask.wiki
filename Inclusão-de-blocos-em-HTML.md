@@ -59,7 +59,7 @@ Com isto feito, teremos os seguintes resultados:
 * index.html:
 ![image](https://github.com/user-attachments/assets/5b041905-d1ee-494b-a1ed-df58b7881d0a)
 
-*teste.html:
+* teste.html:
 ![image](https://github.com/user-attachments/assets/0798f961-ca7b-4efc-a930-66a2146f5fab)
 
 
